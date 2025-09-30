@@ -1,0 +1,27 @@
+{
+    "Version": "2012-10-17",
+    "Statement": [
+        {
+            "Sid": "PermiteListarItensBucket",
+            "Effect": "Allow",
+            "Principal": {
+                "AWS": "<role-assumida>"
+            },
+            "Action": "s3:ListBucket",
+            "Resource": "<nome-do-bucket>"
+        },
+        {
+            "Sid": "PremiteGetPutEtc",
+            "Effect": "Allow",
+            "Principal": {
+                "AWS": "<role-assumida>"
+            },
+            "Action": [
+                "s3:GetObject",
+                "s3:PutObject",
+                "s3:DeleteObject"
+            ],
+            "Resource": "<nome-do-bucket>"
+        }
+    ]
+}
